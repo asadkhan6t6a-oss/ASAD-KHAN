@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="0"
+        android:translateY="0">
+        <!-- Luxury Perfume Flask Silhouette & Habeeby H Monogram in Gold Gradient -->
+        <!-- Perfume bottle cap -->
+        <path
+            android:pathData="M48,26 L60,26 L62,32 L46,32 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="46"
+                    android:startY="26"
+                    android:endX="62"
+                    android:endY="32"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#F7E7A9" />
+                    <item android:offset="0.5" android:color="#D4AF37" />
+                    <item android:offset="1.0" android:color="#AA820A" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Spray nozzle neck -->
+        <path
+            android:fillColor="#E5C158"
+            android:pathData="M51,32 L57,32 L57,36 L51,36 Z" />
+        <!-- Crystal Bottle Body -->
+        <path
+            android:pathData="M38,40 L70,40 L76,74 C76,78 72,82 66,82 L42,82 C36,82 32,78 32,74 L38,40 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="32"
+                    android:startY="40"
+                    android:endX="76"
+                    android:endY="82"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#2A4839" />
+                    <item android:offset="0.3" android:color="#1A3326" />
+                    <item android:offset="1.0" android:color="#0D2017" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M38,40 L70,40 L76,74 C76,78 72,82 66,82 L42,82 C36,82 32,78 32,74 L38,40 Z"
+            android:fillColor="#00000000"
+            android:strokeWidth="2"
+            android:strokeColor="#D4AF37" />
+        <!-- Gold Medallion with letter H in center -->
+        <path
+            android:pathData="M44,48 L64,48 L68,68 L40,68 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="40"
+                    android:startY="48"
+                    android:endX="68"
+                    android:endY="68"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FDF3CB" />
+                    <item android:offset="0.5" android:color="#D4AF37" />
+                    <item android:offset="1.0" android:color="#9E7608" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- H Letter Cutout -->
+        <path
+            android:fillColor="#0D2017"
+            android:pathData="M49,52 L52,52 L52,57 L56,57 L56,52 L59,52 L59,64 L56,64 L56,59.5 L52,59.5 L52,64 L49,64 Z" />
+        <!-- Diamond sparkles -->
+        <path
+            android:fillColor="#FFF4D0"
+            android:pathData="M78,32 L80,36 L84,38 L80,40 L78,44 L76,40 L72,38 L76,36 Z" />
+        <path
+            android:fillColor="#D4AF37"
+            android:pathData="M28,68 L29.5,71 L32.5,72 L29.5,73 L28,76 L26.5,73 L23.5,72 L26.5,71 Z" />
+    </group>
+</vector>

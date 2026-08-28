@@ -1,0 +1,6 @@
+{
+  "name": "Habeeby",
+  "description": "Habeeby - UAE Premier Luxury Fashion, Fragrance & Beauty Shopping",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
